@@ -1,0 +1,266 @@
+[
+  {
+    "id": "range-rover-autobiography-p530-2024",
+    "year": 2024,
+    "make": {
+      "en": "Range Rover",
+      "ar": "رينج روفر"
+    },
+    "brandKey": "range-rover",
+    "model": {
+      "en": "Autobiography P530",
+      "ar": "أوتوبيوجرافي P530"
+    },
+    "condition": "new",
+    "gccSpecs": true,
+    "mileageKm": 0,
+    "engine": {
+      "en": "4.4L Twin-Turbo V8",
+      "ar": "V8 توين تيربو 4.4 لتر"
+    },
+    "transmission": {
+      "en": "8-Speed Automatic",
+      "ar": "أوتوماتيك 8 سرعات"
+    },
+    "horsepower": 523,
+    "exteriorColor": {
+      "en": "Santorini Black Metallic",
+      "ar": "أسود سانتوريني ميتاليك"
+    },
+    "interiorColor": {
+      "en": "Caraway Semi-Aniline Leather",
+      "ar": "جلد كاراواي الفاخر"
+    },
+    "priceSar": 785000,
+    "featured": 1,
+    "images": [
+      "/images/car-range-rover.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Brand-new 2024 Range Rover Autobiography P530 with GCC specifications, SV Bespoke detailing, Executive Class rear seating, Meridian Signature sound, and factory warranty.",
+      "ar": "رينج روفر أوتوبيوجرافي P530 موديل 2024 جديدة كلياً بمواصفات خليجية، مقاعد خلفية تنفيذية، نظام صوتي ميريديان سيجنتشر، وضمان الوكالة."
+    }
+  },
+  {
+    "id": "ferrari-f8-tributo-2023",
+    "year": 2023,
+    "make": {
+      "en": "Ferrari",
+      "ar": "فيراري"
+    },
+    "brandKey": "ferrari",
+    "model": {
+      "en": "F8 Tributo",
+      "ar": "F8 تريبوتو"
+    },
+    "condition": "pre-owned",
+    "gccSpecs": true,
+    "mileageKm": 8500,
+    "engine": {
+      "en": "3.9L Twin-Turbo V8",
+      "ar": "V8 توين تيربو 3.9 لتر"
+    },
+    "transmission": {
+      "en": "7-Speed F1 Dual-Clutch",
+      "ar": "F1 دبل كلتش 7 سرعات"
+    },
+    "horsepower": 710,
+    "exteriorColor": {
+      "en": "Rosso Corsa",
+      "ar": "أحمر روسو كورسا"
+    },
+    "interiorColor": {
+      "en": "Cuoio & Carbon Racing Seats",
+      "ar": "جلد كويو مع مقاعد كاربون فايبر"
+    },
+    "priceSar": 1150000,
+    "featured": 2,
+    "images": [
+      "/images/car-ferrari-f8.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Immaculate GCC-spec 2023 Ferrari F8 Tributo finished in Rosso Corsa with full carbon-fiber driver zone, front suspension lifter, and full dealer service history.",
+      "ar": "فيراري F8 تريبوتو موديل 2023 بمواصفات خليجية وحالة الوكالة، حزمة كاربون فايبر كاملة، نظام رفع المقدمة، وسجل صيانة منتظم."
+    }
+  },
+  {
+    "id": "porsche-911-gt3-rs-2024",
+    "year": 2024,
+    "make": {
+      "en": "Porsche",
+      "ar": "بورش"
+    },
+    "brandKey": "porsche",
+    "model": {
+      "en": "911 GT3 RS",
+      "ar": "911 GT3 RS"
+    },
+    "condition": "new",
+    "gccSpecs": true,
+    "mileageKm": 0,
+    "engine": {
+      "en": "4.0L Naturally Aspirated Flat-6",
+      "ar": "6 سلندر مسطح 4.0 لتر تنفس طبيعي"
+    },
+    "transmission": {
+      "en": "7-Speed PDK",
+      "ar": "PDK 7 سرعات"
+    },
+    "horsepower": 518,
+    "exteriorColor": {
+      "en": "Ice Grey Metallic",
+      "ar": "رمادي ثلجي ميتاليك"
+    },
+    "interiorColor": {
+      "en": "Black Leather & Race-Tex",
+      "ar": "جلد أسود و Race-Tex"
+    },
+    "priceSar": 1350000,
+    "featured": 3,
+    "images": [
+      "/images/car-porsche-gt3rs.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Delivery-mileage 2024 Porsche 911 GT3 RS equipped with Weissach Package, PCCB ceramic brakes, front axle lift, and magnesium forged wheels.",
+      "ar": "بورش 911 GT3 RS موديل 2024 أصفار بمواصفات خليجية، حزمة فايساخ، مكابح سيراميك PCCB، نظام رفع المحور الأمامي، وجنوط مغنيسيوم."
+    }
+  },
+  {
+    "id": "mercedes-amg-g63-2024",
+    "year": 2024,
+    "make": {
+      "en": "Mercedes-Benz",
+      "ar": "مرسيدس-AMG"
+    },
+    "brandKey": "mercedes-benz",
+    "model": {
+      "en": "AMG G63",
+      "ar": "AMG G63"
+    },
+    "condition": "new",
+    "gccSpecs": true,
+    "mileageKm": 0,
+    "engine": {
+      "en": "4.0L Twin-Turbo V8",
+      "ar": "V8 توين تيربو 4.0 لتر"
+    },
+    "transmission": {
+      "en": "9-Speed AMG SPEEDSHIFT",
+      "ar": "AMG SPEEDSHIFT 9 سرعات"
+    },
+    "horsepower": 577,
+    "exteriorColor": {
+      "en": "Obsidian Black Metallic",
+      "ar": "أسود أوبسيديان ميتاليك"
+    },
+    "interiorColor": {
+      "en": "Bengal Red Exclusive Nappa",
+      "ar": "جلد نابا أحمر بنغالي"
+    },
+    "priceSar": 1050000,
+    "featured": 4,
+    "images": [
+      "/images/car-mercedes-g63.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Zero-kilometer 2024 Mercedes-AMG G63 GCC specs featuring AMG Night Package, 22-inch forged cross-spoke wheels, and Burmester surround audio.",
+      "ar": "مرسيدس AMG G63 موديل 2024 جديدة (٠ كم) مواصفات خليجية، الباقة الليلية، جنوط 22 إنش فورجد، ونظام صوتي بورميستر."
+    }
+  },
+  {
+    "id": "lamborghini-urus-performante-2023",
+    "year": 2023,
+    "make": {
+      "en": "Lamborghini",
+      "ar": "لامبورغيني"
+    },
+    "brandKey": "lamborghini",
+    "model": {
+      "en": "Urus Performante",
+      "ar": "أوروس بيرفورمانتي"
+    },
+    "condition": "pre-owned",
+    "gccSpecs": true,
+    "mileageKm": 6200,
+    "engine": {
+      "en": "4.0L Twin-Turbo V8",
+      "ar": "V8 توين تيربو 4.0 لتر"
+    },
+    "transmission": {
+      "en": "8-Speed Automatic",
+      "ar": "أوتوماتيك 8 سرعات"
+    },
+    "horsepower": 657,
+    "exteriorColor": {
+      "en": "Grigio Keres Matte",
+      "ar": "رمادي مطفي جريجيو كيريس"
+    },
+    "interiorColor": {
+      "en": "Nero Cosmus Alcantara",
+      "ar": "ألكانتارا أسود نيرو كوزموس"
+    },
+    "priceSar": 1250000,
+    "featured": 5,
+    "images": [
+      "/images/car-lamborghini-urus.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Low-mileage 2023 Lamborghini Urus Performante with exposed carbon-fiber hood and roof, Akrapovič titanium exhaust, and Bang & Olufsen 3D audio.",
+      "ar": "لامبورغيني أوروس بيرفورمانتي موديل 2023 بممشى قليل ومواصفات خليجية، غطاء محرك وسقف كاربون فايبر، عادم أكرابوفيتش تيتانيوم، وصوت بانج أند أولفسن."
+    }
+  },
+  {
+    "id": "land-rover-defender-110-v8-2024",
+    "year": 2024,
+    "make": {
+      "en": "Land Rover",
+      "ar": "لاند روفر"
+    },
+    "brandKey": "land-rover",
+    "model": {
+      "en": "Defender 110 V8",
+      "ar": "ديفندر 110 V8"
+    },
+    "condition": "new",
+    "gccSpecs": true,
+    "mileageKm": 0,
+    "engine": {
+      "en": "5.0L Supercharged V8",
+      "ar": "V8 سوبرتشارج 5.0 لتر"
+    },
+    "transmission": {
+      "en": "8-Speed Automatic",
+      "ar": "أوتوماتيك 8 سرعات"
+    },
+    "horsepower": 518,
+    "exteriorColor": {
+      "en": "Carpathian Grey Satin",
+      "ar": "رمادي كارباثيان ساتان"
+    },
+    "interiorColor": {
+      "en": "Ebony Windsor Leather",
+      "ar": "جلد ويندسور أسود إيبوني"
+    },
+    "priceSar": 595000,
+    "featured": 6,
+    "images": [
+      "/images/car-defender-v8.jpg",
+      "/images/detail-interior.jpg",
+      "/images/detail-showroom-lounge.jpg"
+    ],
+    "description": {
+      "en": "Brand-new 2024 Land Rover Defender 110 V8 Carpathian Edition with factory satin protective film, air suspension, quad exhausts, and panoramic roof.",
+      "ar": "لاند روفر ديفندر 110 V8 إصدار كارباثيان موديل 2024 جديدة أصفار بمواصفات خليجية، نظام تعليق هوائي، أربع فتحات عادم، وسقف بانورامي."
+    }
+  }
+]
