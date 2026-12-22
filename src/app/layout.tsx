@@ -3,9 +3,9 @@ import { LanguageProvider } from "@/context/LanguageContext";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ratwah Motors | Luxury & Exotic Cars Riyadh",
+  title: "Al Hoot Motors | Luxury & Exotic Cars Sharjah",
   description:
-    "Riyadh's premier destination for curated luxury, exotic, and GCC-spec automobiles. Visit Ratwah Motors on Al Urubah Rd, Al Raed, Riyadh.",
+    "Sharjah's premier destination for curated luxury, exotic, and GCC-spec automobiles. Visit Al Hoot Motors at Showrooms No. 58 & 244, Souq Al Haraj, Sharjah, UAE.",
 };
 
 export default function RootLayout({

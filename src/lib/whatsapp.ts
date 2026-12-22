@@ -39,7 +39,7 @@ export interface Car {
     en: string;
     ar: string;
   };
-  priceSar: number;
+  priceAed: number;
   featured: number;
   images: string[];
   description: {
@@ -48,8 +48,8 @@ export interface Car {
   };
 }
 
-export function formatSarPrice(priceSar: number): string {
-  return priceSar.toLocaleString("en-US");
+export function formatAedPrice(priceAed: number): string {
+  return priceAed.toLocaleString("en-US");
 }
 
 export function buildWhatsAppUrl(message: string): string {
@@ -59,9 +59,9 @@ export function buildWhatsAppUrl(message: string): string {
 }
 
 export function carInquiryMessage(car: Car, lang: Lang): string {
-  const formattedPrice = formatSarPrice(car.priceSar);
+  const formattedPrice = formatAedPrice(car.priceAed);
   if (lang === "ar") {
-    return `السلام عليكم رتوة موتورز، أنا مهتم بسيارة ${car.model.ar} موديل ${car.year} المعروضة بسعر ${formattedPrice} ريال على موقعكم.`;
+    return `السلام عليكم الحوت موتورز، أنا مهتم بسيارة ${car.make.ar} ${car.model.ar} موديل ${car.year} المعروضة بسعر ${formattedPrice} درهم على موقعكم.`;
   }
-  return `Hello Ratwah Motors, I am interested in the ${car.year} ${car.make.en} ${car.model.en} listed at SAR ${formattedPrice} on your website.`;
+  return `Hello Al Hoot Motors, I am interested in the ${car.year} ${car.make.en} ${car.model.en} listed at AED ${formattedPrice} on your website.`;
 }

@@ -4,7 +4,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-export function WhyRatwah() {
+export function WhyAlHoot() {
   const { t } = useLanguage();
 
   return (

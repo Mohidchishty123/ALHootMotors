@@ -42,14 +42,14 @@ export function Navbar() {
                 : "text-xl tracking-normal sm:text-2xl"
             }`}
           >
-            {lang === "en" ? "RATWAH" : t.brandName}
+            {lang === "en" ? "AL HOOT" : t.brandName}
           </span>
           <span
             className={`mt-1 text-[10px] text-gold/85 ${
               lang === "en" ? "uppercase tracking-[0.34em]" : "tracking-normal"
             }`}
           >
-            {lang === "en" ? "MOTORS • RIYADH" : t.brandTagline}
+            {lang === "en" ? "MOTORS • SHARJAH" : t.brandTagline}
           </span>
         </a>
 

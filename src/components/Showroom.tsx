@@ -8,9 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 function todayRowIndex(day: number) {
-  if (day === 6) return 1;
-  if (day === 5) return 2;
-  return 0;
+  return day === 5 ? 1 : 0;
 }
 
 function InfoRow({

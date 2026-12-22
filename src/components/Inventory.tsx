@@ -68,8 +68,8 @@ export function Inventory() {
       return true;
     });
     return [...matches].sort((a, b) => {
-      if (sortBy === "price-asc") return a.priceSar - b.priceSar;
-      if (sortBy === "price-desc") return b.priceSar - a.priceSar;
+      if (sortBy === "price-asc") return a.priceAed - b.priceAed;
+      if (sortBy === "price-desc") return b.priceAed - a.priceAed;
       return a.featured - b.featured;
     });
   }, [cars, search, brand, condition, sortBy]);

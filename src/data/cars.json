@@ -31,7 +31,7 @@
       "en": "Caraway Semi-Aniline Leather",
       "ar": "جلد كاراواي الفاخر"
     },
-    "priceSar": 785000,
+    "priceAed": 785000,
     "featured": 1,
     "images": [
       "/images/car-range-rover.jpg",
@@ -75,7 +75,7 @@
       "en": "Cuoio & Carbon Racing Seats",
       "ar": "جلد كويو مع مقاعد كاربون فايبر"
     },
-    "priceSar": 1150000,
+    "priceAed": 1150000,
     "featured": 2,
     "images": [
       "/images/car-ferrari-f8.jpg",
@@ -119,7 +119,7 @@
       "en": "Black Leather & Race-Tex",
       "ar": "جلد أسود و Race-Tex"
     },
-    "priceSar": 1350000,
+    "priceAed": 1350000,
     "featured": 3,
     "images": [
       "/images/car-porsche-gt3rs.jpg",
@@ -163,7 +163,7 @@
       "en": "Bengal Red Exclusive Nappa",
       "ar": "جلد نابا أحمر بنغالي"
     },
-    "priceSar": 1050000,
+    "priceAed": 1050000,
     "featured": 4,
     "images": [
       "/images/car-mercedes-g63.jpg",
@@ -207,7 +207,7 @@
       "en": "Nero Cosmus Alcantara",
       "ar": "ألكانتارا أسود نيرو كوزموس"
     },
-    "priceSar": 1250000,
+    "priceAed": 1250000,
     "featured": 5,
     "images": [
       "/images/car-lamborghini-urus.jpg",
@@ -251,7 +251,7 @@
       "en": "Ebony Windsor Leather",
       "ar": "جلد ويندسور أسود إيبوني"
     },
-    "priceSar": 595000,
+    "priceAed": 595000,
     "featured": 6,
     "images": [
       "/images/car-defender-v8.jpg",

@@ -1,70 +1,58 @@
 export const CONTACT_INFO = {
   company: {
-    en: "Ratwah Motors",
-    ar: "رتوة موتورز",
+    en: "Al Hoot Motors",
+    ar: "الحوت موتورز",
   },
   fullTitle: {
-    en: "Ratwah Motors — Luxury & Exotic Automotive Showroom",
-    ar: "معرض رتوة للسيارات / رتوة موتورز",
+    en: "Al Hoot Motors — Luxury & Exotic Automotive Showroom",
+    ar: "معرض الحوت موتورز للسيارات الفاخرة والنادرة",
   },
   address: {
-    en: "Al Urubah Rd, Al Raed, Riyadh 12351, Saudi Arabia",
-    ar: "طريق العروبة، حي الرائد، الرياض 12351، المملكة العربية السعودية",
+    en: "Showrooms No. 58 & 244, Souq Al Haraj, Sharjah, UAE",
+    ar: "معرض رقم 58 و 244، سوق الحراج، الشارقة، الإمارات",
   },
-  whatsappNumber: "966544888419",
+  whatsappNumber: "971561800013",
   phones: {
     primarySales: {
-      display: "+966 54 488 8419",
-      href: "tel:+966544888419",
+      display: "+971 56 180 0013",
+      href: "tel:+971561800013",
     },
     secondarySales: {
-      display: "+966 53 154 4378",
-      href: "tel:+966531544378",
-    },
-    management: {
-      display: "+966 59 788 8888",
-      href: "tel:+966597888888",
+      display: "+971 54 589 9094",
+      href: "tel:+971545899094",
     },
   },
-  emails: ["Bader@ratwah.net", "info@ratwah.net"],
+  emails: ["mostafasaied33@gmail.com"],
   instagram: {
-    handle: "@ratwahmotors",
-    url: "https://instagram.com/ratwahmotors",
+    handle: "@alhootmotors",
+    url: "https://instagram.com/alhootmotors",
   },
   hours: {
     en: [
       {
-        days: "Sunday – Thursday",
-        time: "10:00 AM – 1:00 PM & 4:30 PM – 10:00 PM",
+        days: "Sat–Thu",
+        time: "9:00 AM – 10:00 PM",
       },
       {
-        days: "Saturday",
-        time: "4:30 PM – 10:00 PM",
-      },
-      {
-        days: "Friday",
-        time: "Closed",
+        days: "Fri",
+        time: "4:00 PM – 10:00 PM",
       },
     ],
     ar: [
       {
-        days: "الأحد – الخميس",
-        time: "10:00 صباحاً – 1:00 ظهراً و 4:30 عصراً – 10:00 مساءً",
-      },
-      {
-        days: "السبت",
-        time: "4:30 عصراً – 10:00 مساءً",
+        days: "السبت – الخميس",
+        time: "9:00 صباحاً – 10:00 مساءً",
       },
       {
         days: "الجمعة",
-        time: "مغلق",
+        time: "4:00 عصراً – 10:00 مساءً",
       },
     ],
   },
   maps: {
     directionsUrl:
-      "https://www.google.com/maps/dir/?api=1&destination=Ratwah+Motors+Al+Urubah+Rd+Al+Raed+Riyadh+12351",
+      "https://www.google.com/maps/dir/?api=1&destination=Al+Hoot+Motors+Souq+Al+Haraj+Sharjah+UAE",
     embedUrl:
-      "https://www.google.com/maps?q=Ratwah+Motors,+Al+Urubah+Rd,+Al+Raed,+Riyadh+12351&output=embed",
+      "https://www.google.com/maps?q=Al+Hoot+Motors,+Souq+Al+Haraj,+Sharjah,+UAE&z=16&output=embed",
   },
 } as const;

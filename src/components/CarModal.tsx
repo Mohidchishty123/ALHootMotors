@@ -20,7 +20,7 @@ import {
   buildWhatsAppUrl,
   Car,
   carInquiryMessage,
-  formatSarPrice,
+  formatAedPrice,
 } from "@/lib/whatsapp";
 
 interface CarModalProps {
@@ -65,7 +65,7 @@ export function CarModal({ car, onClose }: CarModalProps) {
 
   const make = car.make[lang];
   const model = car.model[lang];
-  const formattedPrice = formatSarPrice(car.priceSar);
+  const formattedPrice = formatAedPrice(car.priceAed);
   const whatsappUrl = buildWhatsAppUrl(carInquiryMessage(car, lang));
 
   const specs = [

@@ -29,7 +29,7 @@ export function Footer() {
                     : "text-2xl"
                 }`}
               >
-                {lang === "en" ? "RATWAH" : CONTACT_INFO.company.ar}
+                {lang === "en" ? "AL HOOT MOTORS" : CONTACT_INFO.company.ar}
               </span>
               <span className="mt-1.5 text-xs text-gold">
                 {lang === "en"
@@ -149,13 +149,6 @@ export function Footer() {
                     className="transition-colors hover:text-white"
                   >
                     {CONTACT_INFO.phones.secondarySales.display}
-                  </a>
-                  <a
-                    href={CONTACT_INFO.phones.management.href}
-                    className="transition-colors hover:text-white"
-                  >
-                    {CONTACT_INFO.phones.management.display} (
-                    {t.showroom.managementTag})
                   </a>
                 </div>
               </li>

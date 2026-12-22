@@ -6,7 +6,7 @@ import {
   buildWhatsAppUrl,
   Car,
   carInquiryMessage,
-  formatSarPrice,
+  formatAedPrice,
 } from "@/lib/whatsapp";
 
 interface CarCardProps {
@@ -21,7 +21,7 @@ export function CarCard({ car, onSelect }: CarCardProps) {
   const model = car.model[lang];
   const engine = car.engine[lang];
   const transmission = car.transmission[lang];
-  const formattedPrice = formatSarPrice(car.priceSar);
+  const formattedPrice = formatAedPrice(car.priceAed);
   const mileageDisplay = `${car.mileageKm.toLocaleString("en-US")} ${
     t.inventory.kmUnit
   }`;

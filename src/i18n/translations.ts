@@ -2,15 +2,15 @@ export type Lang = "en" | "ar";
 
 export const translations = {
   en: {
-    brandName: "Ratwah Motors",
+    brandName: "Al Hoot Motors",
     brandTagline: "Luxury & Exotic Automotive Showroom",
     demoBanner:
-      "Concept Preview built exclusively for Ratwah Motors — Ready for ratwah.net",
+      "Concept Preview built exclusively for Al Hoot Motors — ChishtyTech",
     dismissBanner: "Dismiss announcement",
     backToTop: "Back to top",
     nav: {
       inventory: "Inventory",
-      why: "Why Ratwah",
+      why: "Why Al Hoot",
       showroom: "Showroom",
       contact: "Contact",
       whatsappBtn: "WhatsApp Sales",
@@ -19,9 +19,9 @@ export const translations = {
       closeMenu: "Close navigation menu",
     },
     hero: {
-      eyebrow: "RIYADH, SAUDI ARABIA • AL URUBAH RD",
+      eyebrow: "SHARJAH, UAE • SOUQ AL HARAJ",
       headline:
-        "Riyadh’s Premier Destination for Luxury & Exotic Automobiles",
+        "Sharjah’s Premier Destination for Luxury & Exotic Automobiles",
       headlineAccent: "Luxury & Exotic Automobiles",
       scrollHint: "Scroll to explore",
       stats: {
@@ -34,7 +34,7 @@ export const translations = {
       ctaInventory: "Explore Inventory",
       ctaWhatsapp: "WhatsApp Sales",
       genericWhatsappMsg:
-        "Hello Ratwah Motors, I would like to inquire about your luxury vehicle inventory.",
+        "Hello Al Hoot Motors, I would like to inquire about your luxury vehicle inventory.",
     },
     inventory: {
       eyebrow: "CURATED COLLECTION",
@@ -51,8 +51,8 @@ export const translations = {
       conditionPreOwned: "Pre-Owned",
       sortLabel: "Sort By",
       sortFeatured: "Featured",
-      sortPriceAsc: "Price: Low to High",
-      sortPriceDesc: "Price: High to Low",
+      sortPriceAsc: "Price (AED): Low to High",
+      sortPriceDesc: "Price (AED): High to Low",
       showingCount: "Showing {count} vehicles",
       resetFilters: "Reset Filters",
       noResultsTitle: "No vehicles match your search",
@@ -61,7 +61,7 @@ export const translations = {
       badgeNew: "Brand New",
       badgePreOwned: "Pre-Owned",
       badgeGcc: "GCC Specs",
-      currency: "SAR",
+      currency: "AED",
       kmUnit: "km",
       hpUnit: "HP",
       viewDetails: "View Details",
@@ -89,26 +89,26 @@ export const translations = {
       eyebrow: "VISIT OUR SHOWROOM",
       title: "Experience Luxury in Person",
       subtitle:
-        "Visit our flagship showroom on Al Urubah Road in Riyadh for private viewings and bespoke consultation.",
+        "Visit our showrooms (No. 58 & 244) at Souq Al Haraj in Sharjah for private viewings and bespoke consultation.",
       addressLabel: "Showroom Address",
       hoursLabel: "Working Hours",
-      phoneLabel: "Sales & Management",
+      phoneLabel: "Sales & Inquiries",
       primarySalesTag: "Primary WhatsApp Sales",
       secondarySalesTag: "Secondary Sales",
       managementTag: "Management",
       emailLabel: "Official Email",
       getDirections: "Get Directions",
-      mapTitle: "Ratwah Motors Showroom Location on Google Maps",
+      mapTitle: "Al Hoot Motors Showroom Location on Google Maps",
       today: "Today",
     },
     marquee: {
-      label: "Brands available at Ratwah Motors",
+      label: "Brands available at Al Hoot Motors",
     },
     why: {
-      eyebrow: "THE RATWAH EXPERIENCE",
-      title: "Why Discerning Buyers Choose Ratwah",
+      eyebrow: "THE AL HOOT EXPERIENCE",
+      title: "Why Discerning Buyers Choose Al Hoot Motors",
       subtitle:
-        "A private, transparent, and effortless way to acquire your next luxury or exotic automobile in Riyadh.",
+        "A private, transparent, and effortless way to acquire your next luxury or exotic automobile in Sharjah.",
       items: [
         {
           title: "GCC Specifications",
@@ -130,25 +130,26 @@ export const translations = {
     },
     footer: {
       about:
-        "Riyadh's trusted showroom for hand-picked luxury, exotic, and rare GCC-spec automobiles.",
+        "Sharjah's trusted showroom for hand-picked luxury, exotic, and rare GCC-spec automobiles.",
       quickLinks: "Quick Links",
       contactInfo: "Contact Details",
       hoursTitle: "Opening Hours",
       followUs: "Follow Us",
       rights: "All rights reserved.",
-      domainNote: "Designed exclusively for ratwah.net",
+      domainNote:
+        "Concept Preview built exclusively for Al Hoot Motors — ChishtyTech",
     },
   },
   ar: {
-    brandName: "رتوة موتورز",
+    brandName: "الحوت موتورز",
     brandTagline: "معرض السيارات الفاخرة والنادرة",
     demoBanner:
-      "معاينة تجريبية مصممة خصيصاً لـ رتوة موتورز — جاهزة للنشر على ratwah.net",
+      "معاينة تجريبية مصممة خصيصاً لـ الحوت موتورز — ChishtyTech",
     dismissBanner: "إغلاق التنبيه",
     backToTop: "العودة للأعلى",
     nav: {
       inventory: "المعروض",
-      why: "لماذا رتوة",
+      why: "لماذا الحوت",
       showroom: "المعرض",
       contact: "تواصل معنا",
       whatsappBtn: "واتساب المبيعات",
@@ -157,8 +158,8 @@ export const translations = {
       closeMenu: "إغلاق القائمة",
     },
     hero: {
-      eyebrow: "الرياض، المملكة العربية السعودية • طريق العروبة",
-      headline: "وجهتك الأولى للسيارات الفاخرة والنادرة في الرياض",
+      eyebrow: "الشارقة، الإمارات • سوق الحراج",
+      headline: "وجهتك الأولى للسيارات الفاخرة والنادرة في الشارقة",
       headlineAccent: "للسيارات الفاخرة والنادرة",
       scrollHint: "مرر للاستكشاف",
       stats: {
@@ -171,7 +172,7 @@ export const translations = {
       ctaInventory: "تصفح السيارات",
       ctaWhatsapp: "تواصل عبر واتساب",
       genericWhatsappMsg:
-        "السلام عليكم رتوة موتورز، أرغب بالاستفسار عن السيارات المتوفرة لديكم.",
+        "السلام عليكم الحوت موتورز، أرغب بالاستفسار عن السيارات المتوفرة لديكم.",
     },
     inventory: {
       eyebrow: "التشكيلة المنتقاة",
@@ -188,8 +189,8 @@ export const translations = {
       conditionPreOwned: "مستعملة",
       sortLabel: "الترتيب",
       sortFeatured: "المميزة",
-      sortPriceAsc: "السعر: من الأقل للأعلى",
-      sortPriceDesc: "السعر: من الأعلى للأقل",
+      sortPriceAsc: "السعر (درهم): من الأقل للأعلى",
+      sortPriceDesc: "السعر (درهم): من الأعلى للأقل",
       showingCount: "عرض {count} سيارات",
       resetFilters: "إعادة ضبط الفلاتر",
       noResultsTitle: "لا توجد سيارات مطابقة لبحثك",
@@ -198,7 +199,7 @@ export const translations = {
       badgeNew: "جديدة",
       badgePreOwned: "مستعملة",
       badgeGcc: "مواصفات خليجية",
-      currency: "ريال",
+      currency: "درهم",
       kmUnit: "كم",
       hpUnit: "حصان",
       viewDetails: "عرض التفاصيل",
@@ -226,26 +227,26 @@ export const translations = {
       eyebrow: "زيارة المعرض",
       title: "اختبر الفخامة على أرض الواقع",
       subtitle:
-        "يسعدنا استقبالكم في معرضنا الرئيسي على طريق العروبة بالرياض لمعاينة السيارات والحصول على استشارة خاصة.",
+        "يسعدنا استقبالكم في معارضنا (رقم 58 و 244) في سوق الحراج بالشارقة لمعاينة السيارات والحصول على استشارة خاصة.",
       addressLabel: "عنوان المعرض",
       hoursLabel: "ساعات العمل",
-      phoneLabel: "أرقام المبيعات والإدارة",
+      phoneLabel: "أرقام المبيعات",
       primarySalesTag: "واتساب المبيعات الرئيسي",
       secondarySalesTag: "المبيعات",
       managementTag: "الإدارة",
       emailLabel: "البريد الإلكتروني الرسمي",
       getDirections: "احصل على الاتجاهات",
-      mapTitle: "موقع معرض رتوة موتورز على خرائط جوجل",
+      mapTitle: "موقع معرض الحوت موتورز على خرائط جوجل",
       today: "اليوم",
     },
     marquee: {
-      label: "العلامات المتوفرة لدى رتوة موتورز",
+      label: "العلامات المتوفرة لدى الحوت موتورز",
     },
     why: {
-      eyebrow: "تجربة رتوة",
-      title: "لماذا يختار عملاؤنا رتوة موتورز",
+      eyebrow: "تجربة الحوت موتورز",
+      title: "لماذا يختار عملاؤنا الحوت موتورز",
       subtitle:
-        "طريقة خاصة وشفافة وسهلة لاقتناء سيارتك الفاخرة أو النادرة القادمة في الرياض.",
+        "طريقة خاصة وشفافة وسهلة لاقتناء سيارتك الفاخرة أو النادرة القادمة في الشارقة.",
       items: [
         {
           title: "مواصفات خليجية",
@@ -267,13 +268,14 @@ export const translations = {
     },
     footer: {
       about:
-        "وجهتكم الموثوقة في الرياض لأرقى السيارات الفاخرة والرياضية النادرة بمواصفات خليجية.",
+        "وجهتكم الموثوقة في الشارقة لأرقى السيارات الفاخرة والرياضية النادرة بمواصفات خليجية.",
       quickLinks: "روابط سريعة",
       contactInfo: "بيانات التواصل",
       hoursTitle: "أوقات العمل",
       followUs: "تابعنا",
       rights: "جميع الحقوق محفوظة.",
-      domainNote: "مصمم خصيصاً لـ ratwah.net",
+      domainNote:
+        "معاينة تجريبية مصممة خصيصاً لـ الحوت موتورز — ChishtyTech",
     },
   },
 } as const;

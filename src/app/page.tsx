@@ -6,7 +6,7 @@ import { Inventory } from "@/components/Inventory";
 import { Navbar } from "@/components/Navbar";
 import { Showroom } from "@/components/Showroom";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
-import { WhyRatwah } from "@/components/WhyRatwah";
+import { WhyAlHoot } from "@/components/WhyAlHoot";
 
 export default function Home() {
   return (
@@ -16,7 +16,7 @@ export default function Home() {
         <Hero />
         <BrandMarquee />
         <Inventory />
-        <WhyRatwah />
+        <WhyAlHoot />
         <Showroom />
       </main>
       <Footer />
